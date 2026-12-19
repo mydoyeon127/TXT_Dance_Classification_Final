@@ -2,56 +2,27 @@
 
 **3D 관절 좌표를 활용한 투모로우바이투게더(TXT) 안무 7종 분류**
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mydoyeon127/TXT_Dance_Classification_Final/blob/main/TXT_Dance_Demo.ipynb)
+AI & Machine Learning 기말 프로젝트. 연준의 직캠에서 3D 관절 좌표를 추출하여 음악 없이 안무의 곡명을 분류한다. 최종 Baseline 모델의 평가 결과와 Viser 기반 3D 골격 시각화를 제공한다.
 
-## Online 3D Demo
+### 온라인 3D 시각화
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/mydoyeon127/TXT_Dance_Classification_Final)
 
-GitHub Codespaces를 이용하여 별도의 로컬 개발 환경 없이
-브라우저에서 3D 안무 분류 결과를 확인할 수 있습니다.
+Codespaces에서 별도의 로컬 개발 환경 없이 3D 안무
+시각화와 분류 결과를 확인할 수 있다.
 
-### 실행 방법
-
-1. 위의 Open in GitHub Codespaces 버튼을 클릭합니다.
-2. Create codespace를 선택합니다.
-3. 터미널에서 필요한 라이브러리를 설치합니다.
+터미널에서 다음 명령을 순서대로 실행한다.
 
 ```bash
 python -m pip install numpy pandas torch scipy viser==1.1.1
-```
-
-4. 최종 시각화 코드를 실행합니다.
-
-```bash
 python scripts/p4_demo_music.py
 ```
 
-5. PORTS 탭에서 8080 포트를 브라우저로 엽니다.
+PORTS 탭의 8080 포트를 브라우저에서 연다.
 
-### 제공 기능
-
-- 7개 곡의 A/B 안무 구간 재생
-- 원본 및 보정된 3D 스켈레톤 비교
-- 관절 스무딩 및 지면 보정
-- 실제 곡명과 예측 곡명 표시
-- 정분류 및 오분류 표시
-- 예측 확신도 표시
-- 재생 속도 및 위치 조절
-- 전체 14개 구간 자동 재생
-
-### 실행 환경 안내
-
-온라인 시연에서는 원본 MP4 파일을 포함하지 않으므로
-음악 없이 시각화가 진행됩니다.
-음악 동기화 기능은 원본 MP4를 사용하는 로컬 환경에서 지원됩니다.
-
-WebGL을 지원하는 Chrome 또는 Microsoft Edge 사용을 권장합니다.
-화면이 표시되지 않으면 브라우저의 그래픽 가속 설정을 확인해 주세요.
-
-기존 학습 모델을 사용하며 별도의 재학습은 진행하지 않습니다.
-
-AI & Machine Learning 기말 프로젝트. 연준의 직캠에서 3D 관절 좌표를 추출하여 음악 없이 안무의 곡명을 분류한다. 최종 Baseline 모델의 평가 결과와 Viser 기반 3D 골격 시각화를 제공한다.
+온라인 환경에서는 원본 MP4가 제공되지 않으므로
+음악 없이 시각화된다. Chrome 또는 Microsoft Edge 등
+WebGL 지원 브라우저를 권장한다.
 
 | 최종 테스트 지표 | 결과 |
 |---|---:|
