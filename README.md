@@ -8,6 +8,7 @@ AI & Machine Learning 기말 프로젝트.
 Viser 기반 3D 골격 시각화를 제공한다.
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mydoyeon127/TXT_Dance_Classification_Final/blob/main/TXT_Dance_Demo.ipynb)
+
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/mydoyeon127/TXT_Dance_Classification_Final?quickstart=1)
 
 | 최종 테스트 지표 | 결과 |
