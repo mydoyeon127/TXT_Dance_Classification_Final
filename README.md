@@ -6,7 +6,7 @@ AI & Machine Learning 기말 프로젝트. 연준의 직캠에서 3D 관절 좌�
 
 ### 온라인 3D 시각화
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/mydoyeon127/TXT_Dance_Classification_Final)
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/mydoyeon127/TXT_Dance_Classification_Final?quickstart=1)
 
 Codespaces에서 별도의 로컬 개발 환경 없이 3D 안무
 시각화와 분류 결과를 확인할 수 있다.
