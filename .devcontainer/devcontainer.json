@@ -1,0 +1,13 @@
+{
+  "name": "TXT Dance Classification",
+  "image": "mcr.microsoft.com/devcontainers/python:1-3.11-bookworm",
+  "postCreateCommand": "python -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu && python -m pip install numpy==1.26.4 pandas==2.3.3 scipy==1.13.1 viser==1.1.1",
+  "postStartCommand": "nohup python -u scripts/p4_demo_music.py > /tmp/txt_viser.log 2>&1 < /dev/null &",
+  "forwardPorts": [8080],
+  "portsAttributes": {
+    "8080": {
+      "label": "TXT Dance Classification - 3D Demo",
+      "onAutoForward": "openBrowser"
+    }
+  }
+}
