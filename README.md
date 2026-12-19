@@ -2,33 +2,49 @@
 
 **3D 관절 좌표를 활용한 투모로우바이투게더(TXT) 안무 7종 분류**
 
-AI & Machine Learning 기말 프로젝트. 연준의 직캠에서 3D 관절 좌표를 추출하여 음악 없이 안무의 곡명을 분류한다. 최종 Baseline 모델의 평가 결과와 Viser 기반 3D 골격 시각화를 제공한다.
+AI & Machine Learning 기말 프로젝트.
+연준의 직캠에서 3D 관절 좌표를 추출하여 음악 없이 안무의
+곡명을 분류한다. 최종 Baseline 모델의 평가 결과와
+Viser 기반 3D 골격 시각화를 제공한다.
 
-### 온라인 3D 시각화
-
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mydoyeon127/TXT_Dance_Classification_Final/blob/main/TXT_Dance_Demo.ipynb)
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/mydoyeon127/TXT_Dance_Classification_Final?quickstart=1)
 
-Codespaces에서 별도의 로컬 개발 환경 없이 3D 안무
-시각화와 분류 결과를 확인할 수 있다.
+| 최종 테스트 지표 | 결과 |
+| --- | ---: |
+| 영상 단위 정확도 | **92.86% (13/14)** |
+| 시퀀스 정확도 | 81.33% (122/150) |
+| Macro F1 | 0.92 |
 
-터미널에서 다음 명령을 순서대로 실행한다.
+## 온라인 실행
+
+### Google Colab
+
+저장된 Baseline 모델의 테스트 성능과 실험 결과를 재현한다.
+별도의 모델 재학습은 진행하지 않는다.
+
+### GitHub Codespaces
+
+GitHub Codespaces에서 별도의 로컬 개발 환경 없이
+3D 안무 시각화와 분류 결과를 확인할 수 있다.
+
+1. Open in GitHub Codespaces 버튼을 클릭한다.
+2. Codespace를 생성하거나 기존 환경을 재개한다.
+3. 자동 환경 설치 및 Viser 서버 실행을 기다린다.
+4. 화면이 자동으로 열리지 않으면 PORTS 탭의 8080 포트를 연다.
+
+최초 환경 구성에는 수 분이 소요될 수 있다.
+온라인 환경에서는 원본 MP4를 제공하지 않으므로
+음악 없이 시각화된다.
+
+Chrome 또는 Microsoft Edge 등 WebGL을 지원하는 브라우저를 권장한다.
+화면이 표시되지 않을 경우 그래픽 가속 설정을 확인한다.
+
+자동 실행에 실패할 경우 터미널에서 다음 명령을 실행한다.
 
 ```bash
-python -m pip install numpy pandas torch scipy viser==1.1.1
 python scripts/p4_demo_music.py
 ```
-
-PORTS 탭의 8080 포트를 브라우저에서 연다.
-
-온라인 환경에서는 원본 MP4가 제공되지 않으므로
-음악 없이 시각화된다. Chrome 또는 Microsoft Edge 등
-WebGL 지원 브라우저를 권장한다.
-
-| 최종 테스트 지표 | 결과 |
-|---|---:|
-| 영상 단위 정확도 | **92.86% (13/14)** |
-| 시퀀스 정확도 | **81.33% (122/150)** |
-| Macro F1 | 0.92 |
 
 ## 1. 빠른 실행
 
