@@ -1,0 +1,15 @@
+﻿video,actual,predicted,confidence,sequences,correct
+blue_hour_05_A,blue_hour,blue_hour,0.6959426999092102,14,True
+blue_hour_05_B,blue_hour,blue_hour,0.8071674108505249,10,True
+crown_05_A,crown,crown,0.9475559592247009,18,True
+crown_05_B,crown,crown,0.7434321045875549,14,True
+love_language_05_A,love_language,over_the_moon,0.30737462639808655,9,False
+love_language_05_B,love_language,love_language,0.2638440728187561,11,True
+over_the_moon_05_A,over_the_moon,over_the_moon,0.7989842295646667,13,True
+over_the_moon_05_B,over_the_moon,over_the_moon,0.6250214576721191,10,True
+run_away_05_A,run_away,run_away,0.770525336265564,5,True
+run_away_05_B,run_away,run_away,0.4513838291168213,7,True
+stick_with_you_05_A,stick_with_you,stick_with_you,0.7630179524421692,13,True
+stick_with_you_05_B,stick_with_you,stick_with_you,0.8291716575622559,12,True
+sugar_rush_ride_05_A,sugar_rush_ride,sugar_rush_ride,0.9586787223815918,7,True
+sugar_rush_ride_05_B,sugar_rush_ride,sugar_rush_ride,0.5804041028022766,7,True

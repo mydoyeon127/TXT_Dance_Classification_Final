@@ -1,0 +1,15 @@
+﻿video,actual,predicted_baseline,confidence_baseline,correct_baseline,predicted_smooth,confidence_smooth,correct_smooth,predicted_weighted,confidence_weighted,correct_weighted
+blue_hour_04_A,blue_hour,blue_hour,0.3924062252044678,True,blue_hour,0.3571444451808929,True,blue_hour,0.5670924782752991,True
+blue_hour_04_B,blue_hour,blue_hour,0.6660825610160828,True,blue_hour,0.6084619164466858,True,blue_hour,0.7799514532089233,True
+crown_04_A,crown,crown,0.9996803998947144,True,crown,0.9965603947639464,True,crown,0.9995983839035034,True
+crown_04_B,crown,crown,0.7784517407417297,True,crown,0.8532639145851135,True,crown,0.7448459267616272,True
+love_language_04_A,love_language,love_language,0.7309350967407227,True,love_language,0.8912670612335205,True,love_language,0.7477654218673706,True
+love_language_04_B,love_language,love_language,0.6902415752410889,True,love_language,0.8005151748657227,True,love_language,0.6979026794433594,True
+over_the_moon_04_A,over_the_moon,over_the_moon,0.705104410648346,True,over_the_moon,0.6821572780609131,True,over_the_moon,0.748695969581604,True
+over_the_moon_04_B,over_the_moon,over_the_moon,0.6058439016342163,True,over_the_moon,0.674576461315155,True,over_the_moon,0.5141867399215698,True
+run_away_04_A,run_away,run_away,0.396333634853363,True,love_language,0.3207283020019531,False,run_away,0.6030102968215942,True
+run_away_04_B,run_away,run_away,0.2883643209934234,True,run_away,0.3855378329753876,True,blue_hour,0.31910479068756104,False
+stick_with_you_04_A,stick_with_you,stick_with_you,0.8367906212806702,True,stick_with_you,0.9013131856918336,True,stick_with_you,0.7100411653518677,True
+stick_with_you_04_B,stick_with_you,stick_with_you,0.7061477303504944,True,stick_with_you,0.7380748987197876,True,stick_with_you,0.5469909906387329,True
+sugar_rush_ride_04_A,sugar_rush_ride,sugar_rush_ride,0.8639628291130066,True,sugar_rush_ride,0.8723064661026001,True,sugar_rush_ride,0.9051559567451477,True
+sugar_rush_ride_04_B,sugar_rush_ride,crown,0.3487909734249115,False,crown,0.4251691997051239,False,crown,0.4138623774051666,False

@@ -1,0 +1,5 @@
+﻿model,checkpoint_epoch,val_sequence_accuracy_pct,val_video_accuracy_pct,checkpoint_train_accuracy_pct,checkpoint_train_loss,checkpoint_val_loss,last_epoch,last_train_accuracy_pct,last_val_accuracy_pct,last_val_video_accuracy_pct
+Baseline,24,75.324675,92.857143,93.626374,0.240773,0.902454,30,99.120879,72.727273,92.857143
+Smoothing,26,76.623377,85.714286,95.604396,0.177770,0.879644,30,97.362637,76.623377,92.857143
+Class Weight,25,75.974026,85.714286,95.824176,0.182470,0.873310,30,99.560440,74.025974,92.857143
+Dropout,26,76.623377,85.714286,74.285714,0.650241,0.721854,30,81.538462,72.077922,92.857143

@@ -1,0 +1,18 @@
+# TXT DANCE LAB
+# Python 3.9.12 (Windows).
+# Versions selected from the environment used for the final project.
+# Install only one OpenCV distribution; MediaPipe uses opencv-contrib-python.
+numpy==1.26.4
+pandas==2.3.3
+torch==2.8.0
+mediapipe==0.10.21
+opencv-contrib-python==4.11.0.86
+protobuf==4.25.9
+scipy==1.13.1
+scikit-learn==1.6.1
+matplotlib==3.9.4
+viser==1.1.1
+trimesh==4.12.2
+tqdm==4.63.0
+sounddevice==0.5.6
+imageio-ffmpeg==0.6.0

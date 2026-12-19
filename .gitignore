@@ -1,0 +1,44 @@
+# Python 캐시 및 실행 환경
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# IDE 및 OS 파일
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# 원본 영상 및 음원, 제출용 데모 (공개 저장소에 포함하지 않음)
+/data/raw_videos/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.flac
+
+# 초기 예제에서만 사용하는 자료 및 생성물
+/data/test_keypoints/
+/data/processed/
+
+# 압축 백업 / 별도 유니티 프로젝트
+*.zip
+*.rar
+*.7z
+/AI_ML_Unity_Final/
+
+# 학습된 모델(.pth), 키포인트(.npz), 시퀀스(.npy), 라벨(.json),
+# 실험 결과(.csv, .png)는 재현을 위해 제외하지 않는다.

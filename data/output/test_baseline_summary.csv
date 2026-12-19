@@ -1,0 +1,2 @@
+﻿model,test_sequences,test_videos,correct_videos,sequence_accuracy,video_accuracy
+Baseline,150,14,13,81.33333333333333,92.85714285714286
