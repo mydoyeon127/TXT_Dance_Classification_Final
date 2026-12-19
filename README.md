@@ -88,7 +88,8 @@ python scripts/p4_demo.py
 - 실제 곡명, 예측 곡명, 정오분류, 확신도 표시
 - 종료: 터미널에서 `Ctrl+C`
 
-음악 및 자동 접지 기능을 포함한 데모는 다음 명령으로 실행한다.
+최종 시연 버전은 음악 동기화 및 자동 접지 정렬 기능을 포함한다.
+원본 MP4가 없는 경우에도 음악 없이 시각화를 실행할 수 있다.
 
 ```bash
 python scripts/p4_demo_music.py
@@ -195,7 +196,7 @@ Linear (64 → 7) → logits
 - **Love Language 05_A:** Over The Moon으로 오분류(평균 softmax 확률 30.74%). 두 곡의 상체 앞쪽 팔 동작과 팔을 뻗는 자세가 유사하다. MLP가 관절 속도나 동작의 전환 관계를 명시적으로 모델링하지 않는 점이 혼동에 영향을 주었을 가능성이 있다.
 - **Crown 05_A:** 영상은 정분류했지만 앉았다 일어나는 구간의 관객 가림과 관절 위치 불안정성이 관찰되었다. 자동 접지 정렬은 골격 전체 높이를 조정하는 방식이며 잘못 검출된 관절을 직접 복원하지 못한다.
 - **후속 과제:** 유사 안무 데이터 확대, 낮은 visibility 구간의 보간, 관절 길이 제약, 속도 특징 및 시간적 모델을 별도 검증 데이터에서 비교한다.
-- **실험 한계:** 동일 수행자, 단일 seed(42), 14개 검증·테스트 클립에 대한 결과다. 다른 수행자·촬영 환경에서의 일반화 및 다중 seed에 대한 성능 변동은 검증하지 않았다.
+- - **실험 한계:** 동일 수행자를 대상으로 단일 seed(42)를 사용했으며, 검증 클립 14개와 테스트 클립 14개를 각각 평가했다. 다른 수행자 및 촬영 환경에서의 일반화 성능과 다중 seed에 대한 성능 변동은 검증하지 않았다.
 
 ## 6. 학습 과정 재현 (선택)
 
@@ -222,7 +223,10 @@ python scripts/p5_plot_results.py
 
 ```text
 TXT_Dance_Classification_Final/
+├── .devcontainer/
+│   └── devcontainer.json        # Codespaces 자동 실행 설정
 ├── README.md
+├── TXT_Dance_Demo.ipynb          # Colab 성능 재현
 ├── requirements.txt
 ├── video_sources.csv
 ├── .gitignore
