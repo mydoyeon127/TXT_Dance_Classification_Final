@@ -2,6 +2,8 @@
 
 **3D 관절 좌표를 활용한 투모로우바이투게더(TXT) 안무 7종 분류**
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mydoyeon127/TXT_Dance_Classification_Final/blob/main/TXT_Dance_Demo.ipynb)
+
 AI & Machine Learning 기말 프로젝트. 연준의 직캠에서 3D 관절 좌표를 추출하여 음악 없이 안무의 곡명을 분류한다. 최종 Baseline 모델의 평가 결과와 Viser 기반 3D 골격 시각화를 제공한다.
 
 | 최종 테스트 지표 | 결과 |
