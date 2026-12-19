@@ -1,4 +1,4 @@
-# TXT DANCE LAB
+# TXT DANCE Classification
 
 투모로우바이투게더(TXT) 연준의 안무에서 추출한 3D 관절 좌표를 바탕으로 7개 곡을 분류하는 AI & Machine Learning 기말 프로젝트이다. 학습에 사용하지 않은 테스트 직캠을 분류하고 Viser에서 실제 곡명, 예측 곡명, 확신도 및 원본/보정 골격을 함께 시각화한다.
 
